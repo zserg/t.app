@@ -24,4 +24,14 @@ button {
     font-size: 16px;
     cursor: pointer;
     border-radius: 5px;
+    margin: 5px;
+}
+
+#text-container {
+    min-height: 100px;
+    padding: 10px;
+    border: 1px solid var(--tg-theme-hint-color, #dddddd);
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: left;
 }
